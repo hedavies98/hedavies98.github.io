@@ -1,15 +1,18 @@
 html
 {
 	background:#E4E2DC;
-	display:flex;
-	align-items:center;
-	justify-content:center;
+}
+
+.wrapper
+{
+	display:grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1rem;
 }
 
 body
 {
-	width: 100%;
-	max-width: 1440px;
+	width: 80%;
 	margin: 0 auto;
 	padding: 1rem;
 	box-sizing: border-box;
@@ -18,34 +21,52 @@ body
 	line-height: 1.5;
 }
 
-body > div
+.cell
 {
-	width: 100%;
-	min-width: 0;
+	background-color: #dad8d3;
+	padding: 1rem;
+	border-radius: 0.5rem;
 }
 
-li,p,h1,h2
+li,p
 {
+	font-family: "Noto Music", sans-serif;
 	font-size: 1.2em;
 }
 
-ul
+a 
 {
-	height:auto;
-	transition: opacity 0.5s ease-in;
+	color:rgb(167, 10, 240);
 }
 
-ul,h1{
-	margin-bottom: -1%;
-}
-h1
+h1, h2
 {
 	font-size: 3em;
+	margin-bottom: -1%;
+	font-family: "Permanent Marker", cursive;
 }
 
-h2
-{
-	font-size: 2em;
+/* For note picker */
+#random {
+	border: 0;
+	background-color: rgb(167, 10, 240);
+	color: white;
+	font-family: "Comfortaa";
+	font-size: 1.5rem;
+	padding: 0.25em;
+	border-radius: 0.25em 1em;
+}
+#random:hover {
+	background-color: purple;
+	cursor: pointer;
+}
+#instrument {
+	cursor: pointer;
+	color: rgb(167, 10, 240);
+}
+
+.crossed {
+	text-decoration: rgb(255,36,146) wavy line-through;
 }
 
 .game-summary

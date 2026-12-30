@@ -1,3 +1,13 @@
+# My personal website
+
+An easy-to-share reference for mildly interesting things about me
+
+
+# List of my PC games
+
+Automatically generated from Playnite, some playtime readings and completion status' may be incorrect
+
+
 # Xbox style username generator
 
 Generates an Xbox style username in the form **[Adjective][Noun]** every page load.
