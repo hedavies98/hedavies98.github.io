@@ -1,28 +1,31 @@
 <!DOCTYPE html>
 <head>
     <title>My Games</title>
-    <link rel="stylesheet" type="text/css" href="./main.css">
+    	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Comfortaa&family=Noto+Music">
+    <link rel="stylesheet" type="text/css" href="main.css">
 </head>
 
 <body>
-    <div>
-        <h1>My Games</h1>
-        <div class="game-summary">
-            <h2>Total Games: 1422</h2>
-            <h2>Unplayed Games: 82.9%</h2>
-            <p class="total-playtime">Total Playtime: 114d 4h 58m (2,741.0 hours)</p>
-        </div>
-        <table class="dataframe excel-table">
-  <thead>
-    <tr style="text-align: right;">
-      <th scope="col"><button type="button" class="sort-button" data-sort-label="Game Title">Game Title</button></th>
+    <div id="games">
+        <div class="cell">
+            <h1>My Games</h1>
+            <div class="game-summary">
+                <h2>Total Games: <span class="bold">1423</span></h2>
+                <h2>Unplayed Games: <span class="bold">82.9%</span></h2>
+                <p class="total-playtime">Total Playtime: 114d 4h 58m (2,741.0 hours)</p>
+            </div>
+            <div>
+                <table>
+                    <thead>
+                        <tr>
+                                  <th scope="col"><button type="button" class="sort-button" data-sort-label="Game Title">Game Title</button></th>
       <th scope="col"><button type="button" class="sort-button" data-sort-label="Storefront">Storefront</button></th>
       <th scope="col" aria-sort="ascending"><button type="button" class="sort-button" data-sort-label="Completion Status">Completion Status ↑</button></th>
       <th scope="col"><button type="button" class="sort-button" data-sort-label="Playtime">Playtime</button></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
+                        </tr>
+                    </thead>
+                    <tbody>
+                            <tr>
       <td>Halo: The Master Chief Collection</td>
       <td>Steam</td>
       <td>Playing</td>
@@ -1795,6 +1798,12 @@
     <tr>
       <td>Anodyne 2: Return to Dust</td>
       <td>Steam</td>
+      <td>Not Played</td>
+      <td data-sort-value="0">0m</td>
+    </tr>
+    <tr>
+      <td>Another Crab&#x27;s Treasure</td>
+      <td>Epic</td>
       <td>Not Played</td>
       <td data-sort-value="0">0m</td>
     </tr>
@@ -8554,8 +8563,10 @@
       <td>Not Played</td>
       <td data-sort-value="0">0m</td>
     </tr>
-  </tbody>
-</table>
+                    </tbody>
+                </table>
+            </div>
+        </div>
     </div>
     <script>
 const completionStatusOrder = ["playing", "completed", "beaten", "played", "not played"];

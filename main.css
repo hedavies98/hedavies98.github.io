@@ -42,8 +42,13 @@ a
 h1, h2
 {
 	font-size: 3em;
-	margin-bottom: -1%;
+	margin-bottom: -0.5%;
 	font-family: "Permanent Marker", cursive;
+}
+
+h2 
+{
+	font-size: 2em;
 }
 
 /* For note picker */
@@ -69,31 +74,6 @@ h1, h2
 	text-decoration: rgb(255,36,146) wavy line-through;
 }
 
-.game-summary
-{
-	display: grid;
-	grid-template-columns: max-content max-content;
-	column-gap: 1.5em;
-	align-items: baseline;
-	margin-bottom: 1.25em;
-}
-
-.game-summary h2, .game-summary p
-{
-	margin: 0;
-}
-
-.game-summary .total-playtime
-{
-	grid-column: 1 / -1;
-}
-
-a h2, a p
-{
-	text-decoration: underline;	
-	text-decoration-color: rgb(255,36,146);
-	cursor: pointer;
-}
 
 .bold
 {
@@ -101,32 +81,36 @@ a h2, a p
 	font-weight: bold;
 }
 
-.hidden
+/* For games */
+#games
 {
-	height:0;
-	opacity: 0;
-	overflow: hidden;
+	width: fit-content;
+	margin: auto;
 }
 
-.excel-table {
-	width: 100%;
-	min-width: 640px;
+table {
 	border-collapse: collapse;
 }
 
-.table-container
-{
-	max-width: 100%;
-	overflow-x: auto;
-	-webkit-overflow-scrolling: touch;
-}
-
-.excel-table th {
+table th {
 	color: rgb(255,0,255);
 	padding: 12px;
 	text-align: left;
 	border: 1px solid rgb(255,36,146);
 	background-color: rgba(255, 36, 145, 0.301);
+}
+
+table td {
+	padding: 10px;
+	border: 1px solid rgb(255,36,146);
+}
+
+table td:first-child {
+	color: rgb(255,0,255);	
+}
+
+table tr:nth-child(even) {
+	background-color: #dddbd5;
 }
 
 .sort-button {
@@ -145,45 +129,8 @@ a h2, a p
 	outline-offset: 2px;
 }
 
-.excel-table td {
-	padding: 10px;
-	border: 1px solid rgb(255,36,146);
-}
-
-.excel-table tr:nth-child(even) {
-	background-color: #dddbd5;
-}
-
-.excel-table td:first-child {
-	color: rgb(255,0,255);
-	
-}
-
-@media (orientation: portrait)
-{
-	html
-	{
-		display: block;
-		background: #E4E2DC;
-	}
-
-	body
-	{
-		padding: 0.75rem;
-		font-size: 2em;
-	}
-
-	.game-summary
-	{
-		grid-template-columns: minmax(0, 1fr);
-		row-gap: 0.45em;
-		margin-bottom: 1.25em;
-	}
-
-	.game-summary > *
-	{	
-		width: 100%;
-		box-sizing: border-box;
-		grid-column: 1 / -1;
+@media (orientation: portrait) {
+	.wrapper {
+		grid-template-columns: 1fr;
 	}
 }
